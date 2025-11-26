@@ -5,6 +5,10 @@ import ListaCategorias from './components/categorias/listacategorias/ListaCatego
 import Home from './pages/home/Home'
 import FormCategoria from './components/categorias/formcategoria/FormCategoria'
 import DeletarCategoria from './components/categorias/deletarcategoria/DeletarCategoria'
+import ListaProduto from './components/produto/listaproduto/ListaProduto'
+import FormProduto from './components/produto/formproduto/FormProduto'
+import DeletarProduto from './components/produto/deletarproduto/DeletarProduto'
+
 
 function App() {
 	return (
@@ -19,6 +23,10 @@ function App() {
 						<Route path="/cadastrarCategoria" element={<FormCategoria />} />
 						<Route path="/editarCategoria/:id" element={<FormCategoria />} />
 						<Route path="/deletarcategoria/:id" element={<DeletarCategoria />} />
+						<Route path="/produto/" element={<ListaProduto />} />
+						<Route path="/cadastrarproduto" element={<FormProduto />} />
+						<Route path="/editarproduto/:id" element={<FormProduto />} />
+						<Route path="/deletarproduto/:id" element={<DeletarProduto />} />
 
 
 

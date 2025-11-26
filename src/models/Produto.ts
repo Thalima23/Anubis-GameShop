@@ -1,10 +1,10 @@
 import type Categoria from "./Categoria";
 
 export default interface Produto {
-    id: number;
-    nome: string;
-    preco: number;
-    foto: string;
-    curtir: number;
-    categoria?: Categoria[]| null
+  id: number;
+  nome: string;
+  preco: number;
+  foto: string;
+  curtir: number;
+  categoria: Categoria | null ; 
 }
